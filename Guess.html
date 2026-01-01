@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./game.css">
+</head>
+<body>
+    <div class="wrapper">
+        <div class="leftContainer">
+            <h1>GUESS <br> the <br> NUMBER</h1>
+        </div>
+
+        <div class="midContainer">
+            <ul>
+                <li>Guess a no. between 1 to 100</li>
+                <li>You have 10 attempt to guess right number</li>
+            </ul>
+        </div>
+        
+        <div class="rightContent">
+            <form class="form">
+                <label for="guessField" id="guess">Guess a number</label>
+                <input type="text" id="guessField" class="guessField">
+                <input type="submit" id="subt" value="submit guess" class="guessSubmit" >
+            </form>
+            <div class="resultParas">
+                <p>previous guesses: <span class="guesses"></span></p>
+                <p>guess remaining: <span class="lastResult">10</span></p>
+                <p class="lowOrHi"></p>
+            </div>
+        </div>
+        
+    </div>
+    <script src="./game.js"></script>
+</body>
+</html>
